@@ -1,5 +1,12 @@
 
 # CreditGuard AI
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-red)](https://creditguard-ai-analytics.streamlit.app/)
+
+## Live Application
+
+https://creditguard-ai-analytics.streamlit.app/
+
 ### Explainable Banking Customer Risk Analytics
 
 An end-to-end machine learning and financial analytics
